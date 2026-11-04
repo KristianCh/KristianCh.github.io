@@ -27,28 +27,28 @@ The Service requires the following sensitive permissions to provide its core fea
 *   **Notification Listener Service:** Used to scroll notification text (such as song titles or message previews) on the Glyph interface. This data is read in real-time and is **never** stored or shared.
 *   **Battery Status:** Used to display current charging progress on the device's Glyph lights.
 
-## 2. Data Storage
+## 3. Data Storage
 The Service uses local storage (Shared Preferences) to save configuration of the Service. This data is stored locally on your device and is not synchronized with any cloud services.
 
-## 3. Third-Party Services
+## 4. Third-Party Services
 
 The Service interacts with third-party applications (e.g., Spotify, YouTube, etc.) installed on your device to facilitate displaying currently playing media, audio visualization and previewing notifications. We do not control how these third-party applications handle your data. Please refer to the privacy policies of your respective media player applications.
 
-## 4. Security
+## 5. Security
 
 The Service operates exclusively with local data storage, the security of your information is protected by the security measures implemented on your mobile device's operating system. 
 
 We do not transmit data over the internet; therefore, the risks associated with data interception during transmission are not applicable to this Service. We recommend that you maintain the latest security updates for your device to ensure the integrity of locally stored data.
 
-## 5. Children’s Privacy
+## 6. Children’s Privacy
 
 Our Service does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13.
 
-## 6. Changes to This Privacy Policy
+## 7. Changes to This Privacy Policy
 
 We may update our Privacy Policy from time to time. You are advised to review this page periodically for any changes.
 
-## 7. Contact Us
+## 8. Contact Us
 
 We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last updated" date at the top.
 
